@@ -1,67 +1,67 @@
 /* ==========================================================================
    LittleRoots Design System Tokens
-   Scandinavian-Inspired Early Learning & Childcare Aesthetic
+   Warm Gallery Cream, Charcoal Ink & Expressive Studio Accents (Artifex-Inspired)
    Supports Light/Dark Mode & Logical Properties for LTR/RTL
    ========================================================================== */
 
 :root {
-  /* Core Brand Palette */
-  --lr-forest: #355C46;
-  --lr-forest-deep: #244030;
-  --lr-forest-ink: #1A2F23;
-  --lr-sage: #A8C5A2;
-  --lr-sage-soft: #EBF2E8;
-  --lr-cream: #FAF7EF;
-  --lr-cream-alt: #F4EFE2;
-  --lr-peach: #F2C6AE;
-  --lr-peach-soft: #FCF1EA;
-  --lr-yellow: #E9D68A;
-  --lr-yellow-soft: #FAF5E1;
-  --lr-blue: #A9C6D5;
-  --lr-blue-soft: #EEF5F8;
-  --lr-brown: #796653;
-  --lr-brown-deep: #5C4C3D;
+  /* Core Brand Palette — Inspired by Artifex */
+  --lr-forest: #141416;          /* Espresso Ink (Headings & Strong Ink) */
+  --lr-forest-deep: #111216;     /* Obsidian Charcoal (Footer & Deep Contrast) */
+  --lr-forest-ink: #141416;      /* Deep Text Ink */
+  --lr-sage: #4E7D63;            /* Botanical Sage Green */
+  --lr-sage-soft: #E4ECE6;       /* Soft Sage Mist */
+  --lr-cream: #FAF7F2;           /* Warm Gallery Cream */
+  --lr-cream-alt: #F3ECE2;       /* Warm Linen Secondary Surface */
+  --lr-peach: #F97352;           /* Vibrant Coral Primary Highlight */
+  --lr-peach-soft: #FFEDE9;      /* Soft Coral Blush */
+  --lr-yellow: #F59E0B;          /* Warm Amber Gold */
+  --lr-yellow-soft: #FEF3C7;     /* Soft Amber Cream */
+  --lr-blue: #1E40AF;            /* Crisp Cobalt Blue */
+  --lr-blue-soft: #DBEAFE;       /* Soft Sky Cobalt */
+  --lr-brown: #E85A36;           /* Deep Coral Accent for Display Italics */
+  --lr-brown-deep: #585A66;      /* Slate Neutral Muted Text */
   --lr-white: #FFFFFF;
 
   /* Semantic Light Theme Surfaces & Text */
   --bg-page: var(--lr-cream);
   --bg-surface: var(--lr-white);
   --bg-surface-muted: var(--lr-cream-alt);
-  --bg-header: rgba(250, 247, 239, 0.92);
-  --bg-utility: #2B4C39;
-  --text-utility: #FAF7EF;
+  --bg-header: rgba(255, 255, 255, 0.85);
+  --bg-utility: #111216;
+  --text-utility: #FAF7F2;
 
   --text-primary: var(--lr-forest-ink);
   --text-heading: var(--lr-forest);
-  --text-body: #3E4D44;
-  --text-muted: var(--lr-brown-deep);
+  --text-body: #585A66;
+  --text-muted: #6C7080;
 
-  --border-subtle: rgba(53, 92, 70, 0.12);
-  --border-strong: rgba(53, 92, 70, 0.24);
+  --border-subtle: rgba(20, 20, 22, 0.08);
+  --border-strong: rgba(20, 20, 22, 0.16);
 
-  --accent-primary: var(--lr-forest);
-  --accent-primary-hover: var(--lr-forest-deep);
-  --accent-primary-text: var(--lr-white);
+  --accent-primary: #F97352;     /* Coral-Orange Studio Action */
+  --accent-primary-hover: #E85A36;
+  --accent-primary-text: #FFFFFF;
 
-  --accent-secondary: var(--lr-sage-soft);
-  --accent-secondary-text: var(--lr-forest-deep);
+  --accent-secondary: #E4ECE6;
+  --accent-secondary-text: #141416;
 
   --tint-sage: var(--lr-sage-soft);
   --tint-peach: var(--lr-peach-soft);
   --tint-yellow: var(--lr-yellow-soft);
   --tint-blue: var(--lr-blue-soft);
 
-  --tag-sage-bg: #DCEAD8;
-  --tag-peach-bg: #F9E0D2;
-  --tag-yellow-bg: #F4E9BE;
-  --tag-blue-bg: #DCE9F0;
+  --tag-sage-bg: #E4ECE6;
+  --tag-peach-bg: #FFEDE9;
+  --tag-yellow-bg: #FEF3C7;
+  --tag-blue-bg: #DBEAFE;
 
-  --status-success-bg: #E5F2E6;
-  --status-success-text: #225433;
-  --status-error-bg: #FBEAE8;
-  --status-error-text: #8F2B24;
-  --status-info-bg: #EAF2F6;
-  --status-info-text: #234E63;
+  --status-success-bg: #DCFCE7;
+  --status-success-text: #15803D;
+  --status-error-bg: #FEE2E2;
+  --status-error-text: #B91C1C;
+  --status-info-bg: #DBEAFE;
+  --status-info-text: #1D4ED8;
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -92,10 +92,10 @@
   --radius-pill: 9999px;
   --radius-arch: 50% 50% 1.5rem 1.5rem / 38% 38% 1.5rem 1.5rem;
 
-  --shadow-xs: 0 2px 8px rgba(36, 64, 48, 0.05);
-  --shadow-sm: 0 6px 20px rgba(36, 64, 48, 0.06);
-  --shadow-md: 0 14px 36px rgba(36, 64, 48, 0.08);
-  --shadow-lg: 0 24px 56px rgba(26, 47, 35, 0.12);
+  --shadow-xs: 0 2px 8px rgba(20, 20, 22, 0.04);
+  --shadow-sm: 0 6px 20px rgba(20, 20, 22, 0.07);
+  --shadow-md: 0 14px 36px rgba(20, 20, 22, 0.1);
+  --shadow-lg: 0 24px 56px rgba(20, 20, 22, 0.14);
 
   /* Transitions */
   --ease-gentle: cubic-bezier(0.22, 1, 0.36, 1);
@@ -106,50 +106,50 @@
 
 /* ==========================================================================
    Dark Mode Theme Tokens
-   Warm Nordic Evening Forest Palette — High Readability & Soft Pastels
+   Obsidian Gallery Slate — Crisp Neutrals & Glowing Studio Pastels
    ========================================================================== */
 [data-theme="dark"] {
-  --bg-page: #121B16;
-  --bg-surface: #1A2720;
-  --bg-surface-muted: #213028;
-  --bg-header: rgba(18, 27, 22, 0.92);
-  --bg-utility: #0D1410;
-  --text-utility: #E5E1D6;
+  --bg-page: #0C0D10;
+  --bg-surface: #14161C;
+  --bg-surface-muted: #1A1D24;
+  --bg-header: rgba(22, 25, 34, 0.88);
+  --bg-utility: #08090B;
+  --text-utility: #F7F7F8;
 
-  --text-primary: #F4F0E6;
-  --text-heading: #E8F0E5;
-  --text-body: #C8D3CA;
-  --text-muted: #A9B8AC;
+  --text-primary: #F7F7F8;
+  --text-heading: #F7F7F8;
+  --text-body: #A6AAB8;
+  --text-muted: #8E91A0;
 
-  --border-subtle: rgba(168, 197, 162, 0.16);
-  --border-strong: rgba(168, 197, 162, 0.32);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
 
-  --accent-primary: #A8C5A2;
-  --accent-primary-hover: #BED7B9;
-  --accent-primary-text: #121B16;
+  --accent-primary: #FB7A5A;
+  --accent-primary-hover: #FC9278;
+  --accent-primary-text: #101115;
 
-  --accent-secondary: #26392E;
-  --accent-secondary-text: #E5EFE2;
+  --accent-secondary: #232732;
+  --accent-secondary-text: #F7F7F8;
 
-  --tint-sage: rgba(168, 197, 162, 0.12);
-  --tint-peach: rgba(242, 198, 174, 0.11);
-  --tint-yellow: rgba(233, 214, 138, 0.11);
-  --tint-blue: rgba(169, 198, 213, 0.11);
+  --tint-sage: rgba(94, 168, 126, 0.15);
+  --tint-peach: rgba(249, 115, 82, 0.16);
+  --tint-yellow: rgba(251, 191, 36, 0.14);
+  --tint-blue: rgba(59, 130, 246, 0.15);
 
-  --tag-sage-bg: rgba(168, 197, 162, 0.2);
-  --tag-peach-bg: rgba(242, 198, 174, 0.2);
-  --tag-yellow-bg: rgba(233, 214, 138, 0.2);
-  --tag-blue-bg: rgba(169, 198, 213, 0.2);
+  --tag-sage-bg: rgba(94, 168, 126, 0.18);
+  --tag-peach-bg: rgba(249, 115, 82, 0.18);
+  --tag-yellow-bg: rgba(251, 191, 36, 0.18);
+  --tag-blue-bg: rgba(59, 130, 246, 0.18);
 
-  --status-success-bg: rgba(168, 197, 162, 0.18);
-  --status-success-text: #CBE4C6;
-  --status-error-bg: rgba(226, 114, 102, 0.18);
-  --status-error-text: #FAC7C2;
-  --status-info-bg: rgba(169, 198, 213, 0.18);
-  --status-info-text: #D2E6F0;
+  --status-success-bg: rgba(74, 222, 128, 0.15);
+  --status-success-text: #4ADE80;
+  --status-error-bg: rgba(248, 113, 113, 0.15);
+  --status-error-text: #F87171;
+  --status-info-bg: rgba(96, 165, 250, 0.15);
+  --status-info-text: #60A5FA;
 
-  --shadow-xs: 0 2px 10px rgba(0, 0, 0, 0.25);
-  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.32);
-  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.42);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --shadow-xs: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.7);
 }
