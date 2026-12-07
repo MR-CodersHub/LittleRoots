@@ -164,24 +164,35 @@
     const drawer = document.querySelector('.mobile-drawer');
     const backdrop = document.querySelector('.mobile-drawer-backdrop');
 
+    let scrollLockY = 0;
+
     function openDrawer() {
       if (!drawer || !backdrop) return;
+      scrollLockY = window.scrollY || window.pageYOffset || 0;
       drawer.classList.add('is-open');
       backdrop.classList.add('is-open');
       drawer.setAttribute('aria-hidden', 'false');
       if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
-      document.body.style.overflow = 'hidden';
+      document.documentElement.classList.add('drawer-open');
+      document.body.classList.add('drawer-open');
+      document.body.style.top = `-${scrollLockY}px`;
       const firstInteractive = drawer.querySelector('button, a');
       if (firstInteractive) firstInteractive.focus();
     }
 
     function closeDrawer() {
       if (!drawer || !backdrop) return;
+      const wasOpen = drawer.classList.contains('is-open');
       drawer.classList.remove('is-open');
       backdrop.classList.remove('is-open');
       drawer.setAttribute('aria-hidden', 'true');
       if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
+      document.documentElement.classList.remove('drawer-open');
+      document.body.classList.remove('drawer-open');
+      document.body.style.top = '';
+      if (wasOpen) {
+        window.scrollTo(0, scrollLockY);
+      }
     }
 
     if (toggleBtn) toggleBtn.addEventListener('click', openDrawer);
