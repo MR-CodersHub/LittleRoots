@@ -17,9 +17,9 @@
         ageNote: 'Age Group: Configured per centre care policy (enquire for availability)',
         intro:
           'A tranquil, unhurried care environment designed around gentle daily rhythms, responsive caregiving, sensory exploration, and reassuring warmth for our youngest children.',
-        heroImage: 'assets/images/px-8504335.jpg',
+        heroImage: '../assets/images/px-8504335.jpg',
         heroAlt: 'Caregiver smiling softly while an infant explores natural wooden stacking rings on a woven rug',
-        overviewImage: 'assets/images/px-9455848.jpg',
+        overviewImage: '../assets/images/px-9455848.jpg',
         overviewAlt: 'Caregiver gently holding an infant’s hands in warm natural light',
         purpose:
           'Our Infant Care programme prioritises emotional security, consistent attachment, and gentle sensory discovery. Educators follow each baby’s cues for nourishment, rest, and calm engagement so transitions feel comforting and familiar.',
@@ -33,22 +33,22 @@
           {
             title: 'Sensory Basket Exploration',
             desc: 'Smooth wooden rings, natural linen textures, and soft grasping objects encourage gentle touch and curiosity.',
-            image: 'assets/images/px-3975598.jpg'
+            image: '../assets/images/px-3975598.jpg'
           },
           {
             title: 'Tummy Time & Floor Movement',
             desc: 'Supportive soft mats and cushioned spaces encourage rolling, reaching, and early core strength.',
-            image: 'assets/images/px-3094230.jpg'
+            image: '../assets/images/px-3094230.jpg'
           },
           {
             title: 'Warm Picture & Voice Storytime',
             desc: 'Gentle picture books, rhymes, and warm vocal interactions nurture early listening and comfort.',
-            image: 'assets/images/px-19773956.jpg'
+            image: '../assets/images/px-19773956.jpg'
           },
           {
             title: 'Quiet Rest & Care Routines',
             desc: 'Peaceful rest corners with breathable bedding support unhurried naps and calm hygiene care.',
-            image: 'assets/images/px-7937988.jpg'
+            image: '../assets/images/px-7937988.jpg'
           }
         ],
         benefits: [
@@ -104,9 +104,9 @@
         ageNote: 'Age Group: Configured per centre care policy (enquire for details)',
         intro:
           'Playful foundational learning that sparks curiosity, rich conversation, creative expression, and warm friendship skills in thoughtfully prepared classrooms.',
-        heroImage: 'assets/images/px-8422147.jpg',
+        heroImage: '../assets/images/px-8422147.jpg',
         heroAlt: 'Preschool educators guiding young children with an illustrated alphabet chart',
-        overviewImage: 'assets/images/px-8422148.jpg',
+        overviewImage: '../assets/images/px-8422148.jpg',
         overviewAlt: 'Preschool children gathered around a round table shaping clay together',
         purpose:
           'Our Preschool programme bridges home routines and joyful group learning. Children choose purposeful activities, share ideas with peers, express themselves through art and storytelling, and grow confident in everyday independence.',
@@ -120,22 +120,22 @@
           {
             title: 'Storytelling & Reading Corners',
             desc: 'Small-group read-alouds and cosy tent nooks encourage listening, imagination, and new vocabulary.',
-            image: 'assets/images/px-5608541.jpg'
+            image: '../assets/images/px-5608541.jpg'
           },
           {
             title: 'Creative Clay & Craft Tables',
             desc: 'Sculpting, cutting, and tactile crafting strengthen hand strength and joyful self-expression.',
-            image: 'assets/images/px-8535626.jpg'
+            image: '../assets/images/px-8535626.jpg'
           },
           {
             title: 'Imaginative Role Play',
             desc: 'Play kitchens, wooden vehicles, and shared pretend scenarios foster turn-taking and empathy.',
-            image: 'assets/images/px-8363089.jpg'
+            image: '../assets/images/px-8363089.jpg'
           },
           {
             title: 'Outdoor Garden Discovery',
             desc: 'Watering plants and active outdoor play connect children with nature and fresh air.',
-            image: 'assets/images/px-16850898.jpg'
+            image: '../assets/images/px-16850898.jpg'
           }
         ],
         benefits: [
@@ -191,9 +191,9 @@
         ageNote: 'Age Group: Configured per centre care policy (enquire for details)',
         intro:
           'Thoughtful school readiness nurturing early literacy, hands-on numeracy, collaborative problem-solving, independence, and joyful curiosity.',
-        heroImage: 'assets/images/px-31864418.jpg',
+        heroImage: '../assets/images/px-31864418.jpg',
         heroAlt: 'Young kindergarten learner focused on tactile Montessori materials at a wooden shelf',
-        overviewImage: 'assets/images/px-8535147.jpg',
+        overviewImage: '../assets/images/px-8535147.jpg',
         overviewAlt: 'Educator guiding a child through a geometric pegboard problem-solving task',
         purpose:
           'Kindergarten at LittleRoots prepares children for primary school without sacrificing the joy of childhood. Through tactile literacy games, counting tools, group projects, and self-directed tasks, children build confidence and curiosity.',
@@ -207,22 +207,22 @@
           {
             title: 'Early Literacy & Reading Focus',
             desc: 'Guided phonics stories, independent book exploration, and expressive storytelling sessions.',
-            image: 'assets/images/px-8653444.jpg'
+            image: '../assets/images/px-8653444.jpg'
           },
           {
             title: 'Hands-On Numeracy & Patterns',
             desc: 'Wooden abacuses, counting towers, and geometric boards make numbers visual and concrete.',
-            image: 'assets/images/px-8923958.jpg'
+            image: '../assets/images/px-8923958.jpg'
           },
           {
             title: 'Studio Drawing & Easel Projects',
             desc: 'Observation sketching and multi-step art build planning focus and pencil control.',
-            image: 'assets/images/px-18766022.jpg'
+            image: '../assets/images/px-18766022.jpg'
           },
           {
             title: 'Collaborative Group Inquiry',
             desc: 'Circle discussions invite children to share ideas, listen respectfully, and solve problems together.',
-            image: 'assets/images/px-8613110.jpg'
+            image: '../assets/images/px-8613110.jpg'
           }
         ],
         benefits: [
@@ -278,9 +278,9 @@
         ageNote: 'Age Group: Flexible participation configured with the centre',
         intro:
           'Rich multi-sensory, creative, musical, and motor-skill experiences supporting holistic early childhood growth across every stage.',
-        heroImage: 'assets/images/px-8435817.jpg',
+        heroImage: '../assets/images/px-8435817.jpg',
         heroAlt: 'Child exploring luminous tactile sensory texture with both hands',
-        overviewImage: 'assets/images/px-6437816.jpg',
+        overviewImage: '../assets/images/px-6437816.jpg',
         overviewAlt: 'Two young children exploring keys together on a wooden upright piano',
         purpose:
           'Our Early Development Activities enrich daily childcare through focused sensory play, rhythm and music, mindful movement, and fine-to-gross motor invitations tailored to each child’s emerging abilities.',
@@ -294,22 +294,22 @@
           {
             title: 'Tactile Sensory Trays',
             desc: 'Safe light tables and natural tactile materials stimulate curiosity and focused calm.',
-            image: 'assets/images/px-8435817.jpg'
+            image: '../assets/images/px-8435817.jpg'
           },
           {
             title: 'Music, Rhythm & Instruments',
             desc: 'Exploring melodic tones, clapping rhythms, and singing nurtures listening and coordination.',
-            image: 'assets/images/px-6437816.jpg'
+            image: '../assets/images/px-6437816.jpg'
           },
           {
             title: 'Mindful Balance & Movement',
             desc: 'Playful stretching and balance games develop spatial awareness and joyful body confidence.',
-            image: 'assets/images/px-6951911.jpg'
+            image: '../assets/images/px-6951911.jpg'
           },
           {
             title: 'Fine Motor Precision Play',
             desc: 'Wooden pegs, pincer grasping, and block stacking strengthen finger control for writing readiness.',
-            image: 'assets/images/px-12585867.jpg'
+            image: '../assets/images/px-12585867.jpg'
           }
         ],
         benefits: [
@@ -364,8 +364,8 @@
         category: 'Early Learning',
         title: 'Why Play Matters in Early Childhood',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-31061855.jpg',
-        cardImage: 'assets/images/px-31061855.jpg',
+        heroImage: '../assets/images/px-31061855.jpg',
+        cardImage: '../assets/images/px-31061855.jpg',
         heroAlt: 'Natural handcrafted wooden building blocks arranged on a sunlit timber floor',
         excerpt:
           'Discover how open-ended play quietly lays the deepest foundations for curiosity, problem-solving, emotional balance, and lifelong confidence.',
@@ -398,8 +398,8 @@
         category: 'Parenting Tips',
         title: 'Supporting Language Development Through Everyday Moments',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-19773956.jpg',
-        cardImage: 'assets/images/px-19773956.jpg',
+        heroImage: '../assets/images/px-19773956.jpg',
+        cardImage: '../assets/images/px-19773956.jpg',
         heroAlt: 'Caregiver reading an illustrated picture book warmly beside a young child',
         excerpt:
           'Warm conversation, cozy storytelling, and patient listening turn ordinary daily routines into rich language-building invitations.',
@@ -429,8 +429,8 @@
         category: 'Creative Activities',
         title: 'Encouraging Creative Expression Beyond Perfect Outcomes',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-8535626.jpg',
-        cardImage: 'assets/images/px-8535626.jpg',
+        heroImage: '../assets/images/px-8535626.jpg',
+        cardImage: '../assets/images/px-8535626.jpg',
         heroAlt: 'Children crafting with paper and colorful markers in a sunlit studio room',
         excerpt:
           'Why valuing the process of painting, sculpting, and building nurtures original thinking, fine-motor control, and joyful confidence.',
@@ -460,8 +460,8 @@
         category: 'Health & Wellbeing',
         title: 'Building Healthy Daily Habits in Warm, Predictable Ways',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-5693056.jpg',
-        cardImage: 'assets/images/px-5693056.jpg',
+        heroImage: '../assets/images/px-5693056.jpg',
+        cardImage: '../assets/images/px-5693056.jpg',
         heroAlt: 'Young child happily eating a wholesome fresh sandwich at a wooden table',
         excerpt:
           'Gentle routines around handwashing, wholesome nourishment, movement, and calm rest help children feel secure and capable.',
@@ -491,8 +491,8 @@
         category: 'Child Development',
         title: 'Understanding Early Childhood Milestones Without Comparison',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-6969712.jpg',
-        cardImage: 'assets/images/px-6969712.jpg',
+        heroImage: '../assets/images/px-6969712.jpg',
+        cardImage: '../assets/images/px-6969712.jpg',
         heroAlt: 'Child happily exploring fresh colorful vegetables on a plate during a calm meal',
         excerpt:
           'Every child grows along their own unfolding path—learn how educators observe progress warmly across social, physical, and cognitive areas.',
@@ -524,8 +524,8 @@
         category: 'Centre Updates',
         title: 'Helping Children Develop Social Skills & Kind Friendships',
         attribution: 'LittleRoots Early Learning Journal',
-        heroImage: 'assets/images/px-8926644.jpg',
-        cardImage: 'assets/images/px-8926644.jpg',
+        heroImage: '../assets/images/px-8926644.jpg',
+        cardImage: '../assets/images/px-8926644.jpg',
         heroAlt: 'Three children smiling and reading a book together on comfortable classroom seating',
         excerpt:
           'Guided small-group play, gentle emotional coaching, and shared classroom stories help young children practise kindness and confidence.',

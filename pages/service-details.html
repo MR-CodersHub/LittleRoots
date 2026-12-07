@@ -9,81 +9,39 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23355C46'/%3E%3Cpath d='M12 19V10M12 13c0-4 3.5-6.5 7-6 0 3.5-3 6-7 6Zm0-2c0-3.5-3.5-6-7-5.5 0 3.2 2.8 5.5 7 5.5Z' stroke='%23FAF7EF' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="assets/css/tokens.css" />
-  <link rel="stylesheet" href="assets/css/base.css" />
-  <link rel="stylesheet" href="assets/css/layout.css" />
-  <link rel="stylesheet" href="assets/css/sections.css" />
+<link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/sections.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="utility-bar">
-    <div class="container utility-bar__inner">
-      <div class="utility-bar__tagline">
-        <span class="utility-bar__dot" aria-hidden="true"></span>
-        <span>Warmth, curiosity, and unhurried early childhood care</span>
-      </div>
-      <div class="utility-bar__controls">
-        <a class="utility-link" href="pricing.html">Fee Information</a>
-        <span class="utility-divider" aria-hidden="true"></span>
-        <a class="utility-link" href="login.html">Parent Account</a>
-        <span class="utility-divider" aria-hidden="true"></span>
-        <button type="button" class="control-chip" data-theme-toggle aria-pressed="false" aria-label="Toggle dark and light colour mode">
-          <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg data-icon-sun style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-          <span data-theme-label>Dark Mode</span>
-        </button>
-        <button type="button" class="control-chip" data-dir-toggle aria-pressed="false" aria-label="Toggle text direction between LTR and RTL">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h16M18 10l3 2-3 2"/></svg>
-          <span data-dir-label>RTL Layout</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="LittleRoots Home">
+      <a class="brand" href="../index.html" aria-label="LittleRoots Home">
         <span class="brand__mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 13C12 8.5 16 5.5 20 6c0 4-3.5 7-8 7Z"/><path d="M12 11C12 6.8 8 4 4 4.5c0 3.8 3.3 6.5 8 6.5Z"/><path d="M8 21c1.2-1.5 2.6-2.2 4-2.2s2.8.7 4 2.2"/></svg></span>
         <span class="brand__text"><span class="brand__name">LittleRoots</span><span class="brand__sub">Childcare &amp; Early Learning</span></span>
       </a>
       <nav class="primary-nav" aria-label="Primary navigation">
         <ul class="nav-list">
-          <li class="nav-item nav-item--has-dropdown">
-            <a class="nav-link" href="index.html" data-nav-group="home" aria-expanded="false">Home <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-            <div class="dropdown-menu" role="menu">
-              <a class="dropdown-link" href="index.html" role="menuitem"><span class="dropdown-link__title">Home 1 – Childcare Centre</span><span class="dropdown-link__desc">Warm centre overview &amp; everyday care</span></a>
-              <a class="dropdown-link" href="home-2.html" role="menuitem"><span class="dropdown-link__title">Home 2 – Early Learning</span><span class="dropdown-link__desc">Age groups &amp; developmental approach</span></a>
-            </div>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-          <li class="nav-item nav-item--has-dropdown">
-            <a class="nav-link" href="services.html#programmes" data-nav-group="programmes" aria-expanded="false">Programmes <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-            <div class="dropdown-menu" role="menu">
-              <a class="dropdown-link" href="services.html#programmes" role="menuitem"><span class="dropdown-link__title">All Childcare Programmes</span><span class="dropdown-link__desc">Complete services overview</span></a>
-              <a class="dropdown-link" href="service-details.html?programme=infant" role="menuitem"><span class="dropdown-link__title">Infant Care</span><span class="dropdown-link__desc">Gentle care &amp; sensory bonding</span></a>
-              <a class="dropdown-link" href="service-details.html?programme=preschool" role="menuitem"><span class="dropdown-link__title">Preschool</span><span class="dropdown-link__desc">Curiosity, play &amp; social growth</span></a>
-              <a class="dropdown-link" href="service-details.html?programme=kindergarten" role="menuitem"><span class="dropdown-link__title">Kindergarten</span><span class="dropdown-link__desc">Literacy, numeracy &amp; readiness</span></a>
-              <a class="dropdown-link" href="service-details.html?programme=early-development" role="menuitem"><span class="dropdown-link__title">Early Development</span><span class="dropdown-link__desc">Creative, motor &amp; sensory enrichment</span></a>
-              <a class="dropdown-link" href="pricing.html" role="menuitem"><span class="dropdown-link__title">Programme Fee Guide</span><span class="dropdown-link__desc">Configurable fee options</span></a>
-            </div>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="services.html#activities">Activities</a></li>
-          <li class="nav-item"><a class="nav-link" href="services.html#facilities">Facilities</a></li>
-          <li class="nav-item"><a class="nav-link" href="services.html#team">Our Team</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html#admissions">Admissions</a></li>
-          <li class="nav-item nav-item--has-dropdown">
-            <a class="nav-link" href="blog.html" data-nav-group="blog" aria-expanded="false">Blog <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-            <div class="dropdown-menu" role="menu">
-              <a class="dropdown-link" href="blog.html" role="menuitem"><span class="dropdown-link__title">Parenting Journal</span><span class="dropdown-link__desc">Articles &amp; family resources</span></a>
-              <a class="dropdown-link" href="blog-details.html?article=why-play-matters" role="menuitem"><span class="dropdown-link__title">Featured Article</span><span class="dropdown-link__desc">Why Play Matters in Early Childhood</span></a>
-            </div>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html" data-nav-group="services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html" data-nav-group="blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-nav-group="contact">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <a class="btn btn--secondary btn--sm" href="contact.html#visit">Book a Visit</a>
+        <button type="button" class="control-chip" data-theme-toggle aria-pressed="false" aria-label="Toggle dark and light colour mode">
+          <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg data-icon-sun style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button type="button" class="control-chip" data-dir-toggle aria-pressed="false" aria-label="Toggle text direction between LTR and RTL">
+          <span data-dir-label>RTL</span>
+        </button>
         <a class="btn btn--primary btn--sm" href="contact.html#admissions">Admissions</a>
       </div>
       <button type="button" class="mobile-toggle" data-mobile-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
@@ -95,29 +53,27 @@
   <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
   <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
     <div class="mobile-drawer__top">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21V10"/><path d="M12 13C12 8.5 16 5.5 20 6c0 4-3.5 7-8 7Z"/><path d="M12 11C12 6.8 8 4 4 4.5c0 3.8 3.3 6.5 8 6.5Z"/></svg></span><span class="brand__text"><span class="brand__name">LittleRoots</span><span class="brand__sub">Childcare &amp; Early Learning</span></span></a>
+      <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21V10"/><path d="M12 13C12 8.5 16 5.5 20 6c0 4-3.5 7-8 7Z"/><path d="M12 11C12 6.8 8 4 4 4.5c0 3.8 3.3 6.5 8 6.5Z"/></svg></span><span class="brand__text"><span class="brand__name">LittleRoots</span><span class="brand__sub">Childcare &amp; Early Learning</span></span></a>
       <button type="button" class="mobile-close" data-mobile-close aria-label="Close navigation menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
     <div class="mobile-drawer__toggles">
-      <button type="button" class="control-chip" data-theme-toggle aria-pressed="false"><span data-theme-label>Dark Mode</span></button>
-      <button type="button" class="control-chip" data-dir-toggle aria-pressed="false"><span data-dir-label>RTL Layout</span></button>
+      <button type="button" class="control-chip" data-theme-toggle aria-pressed="false" aria-label="Toggle dark and light colour mode">
+        <svg data-icon-moon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg data-icon-sun style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button type="button" class="control-chip" data-dir-toggle aria-pressed="false"><span data-dir-label>RTL</span></button>
     </div>
     <ul class="mobile-nav-list">
-      <li><button type="button" class="mobile-nav-link" data-mobile-accordion="m-home5" aria-expanded="false"><span>Home</span><span>▾</span></button><div id="m-home5" class="mobile-sublist"><a class="mobile-sublink" href="index.html">Home 1 – Childcare Centre</a><a class="mobile-sublink" href="home-2.html">Home 2 – Early Learning</a></div></li>
-      <li><a class="mobile-nav-link" href="about.html">About Us</a></li>
-      <li><button type="button" class="mobile-nav-link" data-mobile-accordion="m-prog5" aria-expanded="true"><span>Programmes</span><span>▾</span></button><div id="m-prog5" class="mobile-sublist is-open"><a class="mobile-sublink" href="services.html#programmes">All Childcare Programmes</a><a class="mobile-sublink" href="service-details.html?programme=infant">Infant Care</a><a class="mobile-sublink" href="service-details.html?programme=preschool">Preschool</a><a class="mobile-sublink" href="service-details.html?programme=kindergarten">Kindergarten</a><a class="mobile-sublink" href="service-details.html?programme=early-development">Early Development</a><a class="mobile-sublink" href="pricing.html">Programme Fee Guide</a></div></li>
-      <li><a class="mobile-nav-link" href="services.html#activities">Activities</a></li>
-      <li><a class="mobile-nav-link" href="services.html#facilities">Facilities</a></li>
-      <li><a class="mobile-nav-link" href="services.html#team">Our Team</a></li>
-      <li><a class="mobile-nav-link" href="contact.html#admissions">Admissions</a></li>
+      <li><a class="mobile-nav-link" href="../index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="home-2.html">Home 2</a></li>
+      <li><a class="mobile-nav-link" href="about.html">About</a></li>
+      <li><a class="mobile-nav-link" href="services.html">Services</a></li>
       <li><a class="mobile-nav-link" href="blog.html">Blog</a></li>
+      <li><a class="mobile-nav-link" href="pricing.html">Pricing</a></li>
       <li><a class="mobile-nav-link" href="contact.html">Contact</a></li>
-      <li><a class="mobile-nav-link" href="pricing.html">Pricing &amp; Fees</a></li>
-      <li><a class="mobile-nav-link" href="login.html">Parent Account</a></li>
     </ul>
     <div class="mobile-drawer__ctas">
-      <a class="btn btn--primary" href="contact.html#admissions">Admissions Enquiry</a>
-      <a class="btn btn--secondary" href="contact.html#visit">Book a Centre Visit</a>
+      <a class="btn btn--primary" href="contact.html#admissions">Admissions</a>
     </div>
   </aside>
 
@@ -126,7 +82,7 @@
     <section class="hero-canvas" aria-labelledby="prog-hero-title">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+          <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
           <a href="services.html#programmes">Programmes</a> <span aria-hidden="true">/</span>
           <span>Programme Details</span>
         </nav>
@@ -154,7 +110,7 @@
 
           <div class="reveal">
             <div class="media-frame media-frame--arch ratio-4x3">
-              <img data-prog-hero-img src="assets/images/px-8504335.jpg" alt="Caregiver smiling softly while an infant explores wooden stacking rings" />
+              <img data-prog-hero-img src="../assets/images/px-8504335.jpg" alt="Caregiver smiling softly while an infant explores wooden stacking rings" />
             </div>
           </div>
         </div>
@@ -166,7 +122,7 @@
       <div class="container editorial-split">
         <div class="reveal">
           <div class="media-frame ratio-4x3">
-            <img data-prog-overview-img src="assets/images/px-9455848.jpg" alt="Caregiver bonding warmly with an infant in natural light" loading="lazy" />
+            <img data-prog-overview-img src="../assets/images/px-9455848.jpg" alt="Caregiver bonding warmly with an infant in natural light" loading="lazy" />
           </div>
         </div>
         <div class="reveal">
@@ -208,7 +164,7 @@
         <div class="activities-grid reveal" data-prog-activities>
           <!-- Populated dynamically by interactive.js from data.js; baseline semantic fallback included -->
           <article class="activity-card">
-            <div class="activity-card__media"><img src="assets/images/px-3975598.jpg" alt="Wooden Montessori blocks" loading="lazy" /></div>
+            <div class="activity-card__media"><img src="../assets/images/px-3975598.jpg" alt="Wooden Montessori blocks" loading="lazy" /></div>
             <div class="activity-card__body"><h4>Sensory Basket Exploration</h4><p>Smooth natural timber rings and linen textures spark gentle tactile discovery.</p></div>
           </article>
         </div>
@@ -278,7 +234,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21V10"/><path d="M12 13C12 8.5 16 5.5 20 6c0 4-3.5 7-8 7Z"/><path d="M12 11C12 6.8 8 4 4 4.5c0 3.8 3.3 6.5 8 6.5Z"/><path d="M8 21c1.2-1.5 2.6-2.2 4-2.2s2.8.7 4 2.2"/></svg></span><span class="brand__text"><span class="brand__name">LittleRoots</span><span class="brand__sub">Childcare &amp; Early Learning</span></span></a>
+          <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21V10"/><path d="M12 13C12 8.5 16 5.5 20 6c0 4-3.5 7-8 7Z"/><path d="M12 11C12 6.8 8 4 4 4.5c0 3.8 3.3 6.5 8 6.5Z"/><path d="M8 21c1.2-1.5 2.6-2.2 4-2.2s2.8.7 4 2.2"/></svg></span><span class="brand__text"><span class="brand__name">LittleRoots</span><span class="brand__sub">Childcare &amp; Early Learning</span></span></a>
           <p class="footer-brand__desc">A calm, warm early learning community devoted to nurturing curious minds, confident steps, and joyful childhood memories through play and care.</p>
           <div class="footer-newsletter">
             <div class="footer-newsletter__title">Parent Journal Updates</div>
@@ -290,22 +246,22 @@
             </form>
           </div>
         </div>
-        <div><h3 class="footer-col__title">Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home 1 – Childcare Centre</a></li><li><a href="home-2.html">Home 2 – Early Learning</a></li><li><a href="about.html">About LittleRoots</a></li><li><a href="services.html#facilities">Facilities &amp; Safety</a></li><li><a href="services.html#team">Meet Our Team</a></li><li><a href="pricing.html">Fee Information</a></li></ul></div>
+        <div><h3 class="footer-col__title">Quick Links</h3><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="home-2.html">Home 2</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="contact.html">Contact</a></li></ul></div>
         <div><h3 class="footer-col__title">Programmes</h3><ul class="footer-links"><li><a href="service-details.html?programme=infant">Infant Care</a></li><li><a href="service-details.html?programme=preschool">Preschool</a></li><li><a href="service-details.html?programme=kindergarten">Kindergarten</a></li><li><a href="service-details.html?programme=early-development">Early Development</a></li><li><a href="contact.html#admissions">Admissions Enquiry</a></li><li><a href="contact.html#visit">Schedule a Centre Visit</a></li></ul></div>
         <div><h3 class="footer-col__title">Activities &amp; Blog</h3><ul class="footer-links"><li><a href="services.html#activities">Storytelling &amp; Reading</a></li><li><a href="services.html#activities">Creative Art &amp; Painting</a></li><li><a href="services.html#activities">Music &amp; Movement</a></li><li><a href="services.html#activities">Sensory &amp; Motor Play</a></li><li><a href="blog.html">Parenting Articles</a></li><li><a href="contact.html#faqs">Parent FAQs</a></li></ul></div>
         <div><h3 class="footer-col__title">Centre Contact</h3><div class="footer-contact-list"><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>[Centre Address — Editable in Config]</span></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>[Centre Phone — Editable]</span></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg><span>[Enquiry Email — Editable]</span></div><div class="footer-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>[Opening Hours — Confirmed by Centre]</span></div></div></div>
       </div>
       <div class="footer-bottom">
         <span>&copy; 2026 LittleRoots Childcare &amp; Early Learning Centre. All rights reserved.</span>
-        <div class="footer-bottom__links"><a href="login.html">Parent Login / Register</a><a href="contact.html#admissions">Admissions Guide</a><a href="maintenance.html">Site Status</a></div>
+        <div class="footer-bottom__links"><a href="contact.html#admissions">Admissions Guide</a><a href="maintenance.html">Site Status</a></div>
       </div>
     </div>
   </footer>
 
   <button type="button" class="back-to-top" data-back-to-top aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m18 15-6-6-6 6"/></svg></button>
 
-  <script src="assets/js/core.js" defer></script>
-  <script src="assets/js/data.js" defer></script>
-  <script src="assets/js/interactive.js" defer></script>
+  <script src="../assets/js/core.js" defer></script>
+  <script src="../assets/js/data.js" defer></script>
+  <script src="../assets/js/interactive.js" defer></script>
 </body>
 </html>

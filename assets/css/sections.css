@@ -1648,61 +1648,8 @@
 }
 
 /* ==========================================================================
-   LOGIN / REGISTER, 404 & MAINTENANCE
+   404 & MAINTENANCE
    ========================================================================== */
-.auth-wrapper {
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 2rem;
-  align-items: stretch;
-}
-
-@media (max-width: 880px) {
-  .auth-wrapper {
-    grid-template-columns: 1fr;
-  }
-}
-
-.auth-showcase {
-  border-radius: var(--radius-xl);
-  background-color: var(--tint-sage);
-  border: 1px solid var(--border-subtle);
-  padding: clamp(1.75rem, 3.5vw, 2.75rem);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-
-.password-wrap {
-  position: relative;
-}
-
-.password-wrap .form-control {
-  padding-inline-end: 3rem;
-}
-
-.password-toggle {
-  position: absolute;
-  top: 50%;
-  inset-inline-end: 0.75rem;
-  transform: translateY(-50%);
-  border: none;
-  background: transparent;
-  color: var(--text-muted);
-  padding: 0.3rem;
-  display: grid;
-  place-items: center;
-}
-
-.auth-tab-panels > .auth-panel {
-  display: none;
-}
-
-.auth-tab-panels > .auth-panel.is-active {
-  display: block;
-}
-
 .error-stage,
 .maintenance-stage {
   padding-block: clamp(3.5rem, 8vw, 6.5rem);

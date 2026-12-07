@@ -208,30 +208,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Password Visibility Toggles
-     ------------------------------------------------------------------------ */
-  function initPasswordToggles() {
-    document.querySelectorAll('[data-toggle-password]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const targetId = btn.getAttribute('data-toggle-password');
-        const input = document.getElementById(targetId);
-        if (!input) return;
-        const showing = input.type === 'text';
-        input.type = showing ? 'password' : 'text';
-        btn.setAttribute('aria-pressed', String(!showing));
-        btn.setAttribute('aria-label', showing ? 'Show password' : 'Hide password');
-        const eyeOpen = btn.querySelector('[data-eye-open]');
-        const eyeClosed = btn.querySelector('[data-eye-closed]');
-        if (eyeOpen && eyeClosed) {
-          eyeOpen.style.display = showing ? 'inline-block' : 'none';
-          eyeClosed.style.display = showing ? 'none' : 'inline-block';
-        }
-      });
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     6. Comprehensive Form Validation (Honest Static Feedback)
+     5. Comprehensive Form Validation (Honest Static Feedback)
      ------------------------------------------------------------------------ */
   function setFieldError(input, message) {
     const field = input.closest('.form-field') || input.parentElement;
@@ -268,13 +245,6 @@
       const min = Number(input.getAttribute('minlength'));
       if (val.length < min) {
         return `${label} must be at least ${min} characters.`;
-      }
-    }
-    if (input.hasAttribute('data-match')) {
-      const targetId = input.getAttribute('data-match');
-      const targetInput = form.querySelector(`#${targetId}`);
-      if (targetInput && val !== targetInput.value.trim()) {
-        return 'Passwords do not match.';
       }
     }
     if (input.type === 'date' && input.hasAttribute('data-past-only') && val) {
@@ -566,7 +536,6 @@
     initDynamicBlogDetails();
     initLightbox();
     initAccordions();
-    initPasswordToggles();
     initForms();
   });
 })();

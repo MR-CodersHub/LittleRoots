@@ -53,7 +53,7 @@
       btn.setAttribute('aria-pressed', String(isRtl));
       const label = btn.querySelector('[data-dir-label]');
       if (label) {
-        label.textContent = isRtl ? 'LTR Layout' : 'RTL Layout';
+        label.textContent = isRtl ? 'LTR' : 'RTL';
       }
     });
   }
@@ -140,7 +140,7 @@
   window.LittleRoots.showToast = showToast;
 
   /* ------------------------------------------------------------------------
-     3. Sticky Header, Dropdowns & Mobile Navigation Drawer
+     3. Sticky Header & Mobile Navigation Drawer
      ------------------------------------------------------------------------ */
   function initHeaderAndNav() {
     const header = document.querySelector('.site-header');
@@ -152,46 +152,8 @@
       window.addEventListener('scroll', updateSticky, { passive: true });
     }
 
-    // Accessible desktop dropdown click/keyboard support
-    const navItems = document.querySelectorAll('.nav-item--has-dropdown');
-    navItems.forEach((item) => {
-      const trigger = item.querySelector('.nav-link');
-      if (!trigger) return;
-
-      trigger.addEventListener('click', (e) => {
-        if (trigger.getAttribute('href') === '#') {
-          e.preventDefault();
-        }
-        const willOpen = !item.classList.contains('is-open');
-        navItems.forEach((other) => {
-          if (other !== item) {
-            other.classList.remove('is-open');
-            const ot = other.querySelector('.nav-link');
-            if (ot) ot.setAttribute('aria-expanded', 'false');
-          }
-        });
-        item.classList.toggle('is-open', willOpen);
-        trigger.setAttribute('aria-expanded', String(willOpen));
-      });
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!e.target.closest('.nav-item--has-dropdown')) {
-        navItems.forEach((item) => {
-          item.classList.remove('is-open');
-          const t = item.querySelector('.nav-link');
-          if (t) t.setAttribute('aria-expanded', 'false');
-        });
-      }
-    });
-
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        navItems.forEach((item) => {
-          item.classList.remove('is-open');
-          const t = item.querySelector('.nav-link');
-          if (t) t.setAttribute('aria-expanded', 'false');
-        });
         closeDrawer();
       }
     });
@@ -230,17 +192,6 @@
       drawer.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', closeDrawer);
       });
-
-      drawer.querySelectorAll('[data-mobile-accordion]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const targetId = btn.getAttribute('data-mobile-accordion');
-          const panel = document.getElementById(targetId);
-          if (!panel) return;
-          const expanded = btn.getAttribute('aria-expanded') === 'true';
-          btn.setAttribute('aria-expanded', String(!expanded));
-          panel.classList.toggle('is-open', !expanded);
-        });
-      });
     }
   }
 
@@ -257,35 +208,34 @@
         const href = link.getAttribute('href') || '';
         if (!href) return;
         const [linkFile, linkHash] = href.split('#');
-        const normalizedLinkFile = linkFile || 'index.html';
+        const normalizedLinkFile = (linkFile || 'index.html').split('/').pop();
 
         if (normalizedLinkFile === file) {
           if (hash && linkHash && `#${linkHash}` === hash) {
             link.classList.add('is-active');
           } else if (!hash && !linkHash) {
             link.classList.add('is-active');
-          } else if (file === 'services.html' && !hash && linkHash === 'programmes') {
-            link.classList.add('is-active');
           } else if (file === 'contact.html' && !hash && !linkHash) {
             link.classList.add('is-active');
           }
         }
-        // Highlight parent dropdown trigger on sub-pages
-        if ((file === 'home-2.html' || file === 'index.html') && link.dataset.navGroup === 'home') {
+
+        // Highlight parent dropdown triggers when on sub-pages or anchored sections
+        if ((file === 'services.html' || file === 'service-details.html') && link.dataset.navGroup === 'services') {
           link.classList.add('is-active');
         }
-        if ((file === 'service-details.html' || file === 'pricing.html') && link.dataset.navGroup === 'programmes') {
+        if ((file === 'blog.html' || file === 'blog-details.html') && link.dataset.navGroup === 'blog') {
           link.classList.add('is-active');
         }
-        if ((file === 'blog-details.html' || file === 'blog.html') && link.dataset.navGroup === 'blog') {
+        if (file === 'contact.html' && link.dataset.navGroup === 'contact') {
           link.classList.add('is-active');
         }
       });
     };
 
-    markMatches('.primary-nav .nav-link, .dropdown-link, .utility-link, .mobile-nav-link');
+    markMatches('.primary-nav .nav-link, .mobile-nav-link');
     window.addEventListener('hashchange', () => {
-      markMatches('.primary-nav .nav-link, .dropdown-link, .utility-link, .mobile-nav-link');
+      markMatches('.primary-nav .nav-link, .mobile-nav-link');
     });
   }
 
