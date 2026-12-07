@@ -296,6 +296,7 @@
   function initScrollReveal() {
     const staggerSelectors = [
       '.programmes-grid',
+      '.prog-bento-grid',
       '.bento-gallery',
       '.stage-grid',
       '.five-pillars-grid',

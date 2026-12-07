@@ -134,73 +134,153 @@
     <!-- Section 2: Our Childcare Programmes -->
     <section id="programmes" class="section section--surface" aria-labelledby="services-programmes-heading">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Our Childcare Programmes</span>
-          <h2 id="services-programmes-heading">Warm, Stage-Responsive Care &amp; Early Education</h2>
-          <p>Specific age range brackets are provided directly per centre policy; select any programme to inspect its full learning overview.</p>
+        <div class="programmes-toolbar reveal">
+          <div class="section-header">
+            <span class="eyebrow">Our Childcare Programmes</span>
+            <h2 id="services-programmes-heading">Warm, Stage-Responsive Care &amp; Early Education</h2>
+            <p>Specific age range brackets are provided directly per centre policy; select any programme to inspect its full learning overview.</p>
+          </div>
+
+          <div class="filter-tabs" data-filter-group="services-programmes" role="group" aria-label="Filter childcare programmes">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All Stages</button>
+            <button type="button" class="filter-tab" data-filter="infant" aria-pressed="false">Infant Care</button>
+            <button type="button" class="filter-tab" data-filter="preschool" aria-pressed="false">Preschool</button>
+            <button type="button" class="filter-tab" data-filter="kindergarten" aria-pressed="false">Kindergarten</button>
+            <button type="button" class="filter-tab" data-filter="early-development" aria-pressed="false">Early Development</button>
+          </div>
         </div>
 
-        <div class="programme-showcase-list reveal">
-          <article class="programme-row">
-            <div class="programme-row__media">
-              <img src="../assets/images/px-8504335.jpg" alt="Smiling caregiver watching an infant play with natural wooden rings on a soft rug" loading="lazy" />
+        <div class="prog-bento-grid reveal">
+          <article class="prog-bento-card prog-bento-card--wide prog-bento-card--coral" data-filter-item="services-programmes" data-category="infant">
+            <div class="prog-bento-card__media">
+              <div class="prog-bento-card__frame">
+                <img src="../assets/images/px-8504335.jpg" alt="Smiling caregiver watching an infant play with natural wooden rings on a soft rug" loading="lazy" />
+              </div>
+              <div class="prog-bento-card__float" aria-hidden="true">
+                <span class="floating-live-dot"></span>
+                <span>Sensory &amp; Bonding Focus</span>
+              </div>
             </div>
-            <div class="programme-row__body">
-              <div><span class="pill pill--peach">Infant Care</span></div>
-              <h3>Infant Care</h3>
-              <p>Nurturing daily care, calm sensory exploration, gentle floor movement, and unhurried responsive interactions tailored around each infant’s individual comfort and cues.</p>
-              <p style="font-size: var(--text-xs); font-weight: 600; color: var(--text-muted);">Age Range: Configured per centre policy (available on enquiry)</p>
-              <div class="btn-group" style="margin-top: 0.4rem;">
-                <a class="btn btn--primary btn--sm" href="service-details.html?programme=infant">Programme Details</a>
-                <a class="btn btn--secondary btn--sm" href="contact.html?programme=Infant%20Care#admissions">Enquire</a>
+            <div class="prog-bento-card__body">
+              <div>
+                <div class="prog-bento-card__head">
+                  <span class="pill pill--peach">Infant Care</span>
+                  <span class="prog-bento-card__num" aria-hidden="true">01</span>
+                </div>
+                <h3 style="margin-top: 0.75rem;">Infant Care</h3>
+                <p style="font-size: var(--text-sm); margin-top: 0.55rem;">Nurturing daily care, calm sensory exploration, gentle floor movement, and unhurried responsive interactions tailored around each infant’s cues.</p>
+                <div class="prog-focus-chips" aria-label="Infant Care highlights">
+                  <span class="prog-focus-chip">Sensory Baskets</span>
+                  <span class="prog-focus-chip">Tummy Time</span>
+                  <span class="prog-focus-chip">Calm Routines</span>
+                </div>
+              </div>
+              <div>
+                <p class="prog-bento-card__meta">Age Range: Configured per centre policy (available on enquiry)</p>
+                <div class="btn-group">
+                  <a class="btn btn--primary btn--sm" href="service-details.html?programme=infant">Programme Details</a>
+                  <a class="btn btn--secondary btn--sm" href="contact.html?programme=Infant%20Care#admissions">Enquire</a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="programme-row programme-row--flip">
-            <div class="programme-row__media">
-              <img src="../assets/images/px-8422147.jpg" alt="Preschool educators guiding young children with an illustrated alphabet chart" loading="lazy" />
+          <article class="prog-bento-card prog-bento-card--narrow prog-bento-card--sage" data-filter-item="services-programmes" data-category="preschool">
+            <div class="prog-bento-card__media">
+              <div class="prog-bento-card__frame">
+                <img src="../assets/images/px-8422147.jpg" alt="Preschool educators guiding young children with an illustrated alphabet chart" loading="lazy" />
+              </div>
+              <div class="prog-bento-card__float" aria-hidden="true">
+                <span>Art, Stories &amp; Play</span>
+              </div>
             </div>
-            <div class="programme-row__body">
-              <div><span class="pill">Preschool</span></div>
-              <h3>Preschool</h3>
-              <p>Foundational learning woven through open-ended play, lively conversation, creative studio art, shared storytelling, and warm peer friendships.</p>
-              <p style="font-size: var(--text-xs); font-weight: 600; color: var(--text-muted);">Age Range: Configured per centre policy (available on enquiry)</p>
-              <div class="btn-group" style="margin-top: 0.4rem;">
-                <a class="btn btn--primary btn--sm" href="service-details.html?programme=preschool">Programme Details</a>
-                <a class="btn btn--secondary btn--sm" href="contact.html?programme=Preschool#admissions">Enquire</a>
+            <div class="prog-bento-card__body">
+              <div>
+                <div class="prog-bento-card__head">
+                  <span class="pill">Preschool</span>
+                  <span class="prog-bento-card__num" aria-hidden="true">02</span>
+                </div>
+                <h3 style="margin-top: 0.75rem;">Preschool</h3>
+                <p style="font-size: var(--text-sm); margin-top: 0.55rem;">Foundational learning woven through open-ended play, lively conversation, expressive studio art, storytelling, and peer friendships.</p>
+                <div class="prog-focus-chips" aria-label="Preschool highlights">
+                  <span class="prog-focus-chip">Story Circles</span>
+                  <span class="prog-focus-chip">Expressive Art</span>
+                  <span class="prog-focus-chip">Peer Social Play</span>
+                </div>
+              </div>
+              <div>
+                <p class="prog-bento-card__meta">Age Range: Configured per centre policy (available on enquiry)</p>
+                <div class="btn-group">
+                  <a class="btn btn--primary btn--sm" href="service-details.html?programme=preschool">Programme Details</a>
+                  <a class="btn btn--secondary btn--sm" href="contact.html?programme=Preschool#admissions">Enquire</a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="programme-row">
-            <div class="programme-row__media">
-              <img src="../assets/images/px-31864418.jpg" alt="Kindergarten child engaged thoughtfully with tactile Montessori wooden materials" loading="lazy" />
+          <article class="prog-bento-card prog-bento-card--narrow prog-bento-card--amber" data-filter-item="services-programmes" data-category="kindergarten">
+            <div class="prog-bento-card__media">
+              <div class="prog-bento-card__frame">
+                <img src="../assets/images/px-31864418.jpg" alt="Kindergarten child engaged thoughtfully with tactile Montessori wooden materials" loading="lazy" />
+              </div>
+              <div class="prog-bento-card__float" aria-hidden="true">
+                <span>School Readiness Habits</span>
+              </div>
             </div>
-            <div class="programme-row__body">
-              <div><span class="pill pill--yellow">Kindergarten</span></div>
-              <h3>Kindergarten</h3>
-              <p>Early literacy, concrete hands-on numeracy, collaborative inquiry, and joyful independence supporting a confident, curious transition toward primary school readiness.</p>
-              <p style="font-size: var(--text-xs); font-weight: 600; color: var(--text-muted);">Age Range: Configured per centre policy (available on enquiry)</p>
-              <div class="btn-group" style="margin-top: 0.4rem;">
-                <a class="btn btn--primary btn--sm" href="service-details.html?programme=kindergarten">Programme Details</a>
-                <a class="btn btn--secondary btn--sm" href="contact.html?programme=Kindergarten#admissions">Enquire</a>
+            <div class="prog-bento-card__body">
+              <div>
+                <div class="prog-bento-card__head">
+                  <span class="pill pill--yellow">Kindergarten</span>
+                  <span class="prog-bento-card__num" aria-hidden="true">03</span>
+                </div>
+                <h3 style="margin-top: 0.75rem;">Kindergarten</h3>
+                <p style="font-size: var(--text-sm); margin-top: 0.55rem;">Early literacy, concrete hands-on numeracy, collaborative inquiry, and joyful independence supporting confident primary school readiness.</p>
+                <div class="prog-focus-chips" aria-label="Kindergarten highlights">
+                  <span class="prog-focus-chip">Early Literacy</span>
+                  <span class="prog-focus-chip">Hands-On Math</span>
+                  <span class="prog-focus-chip">Inquiry Play</span>
+                </div>
+              </div>
+              <div>
+                <p class="prog-bento-card__meta">Age Range: Configured per centre policy (available on enquiry)</p>
+                <div class="btn-group">
+                  <a class="btn btn--primary btn--sm" href="service-details.html?programme=kindergarten">Programme Details</a>
+                  <a class="btn btn--secondary btn--sm" href="contact.html?programme=Kindergarten#admissions">Enquire</a>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="programme-row programme-row--flip">
-            <div class="programme-row__media">
-              <img src="../assets/images/px-8535147.jpg" alt="Educator gently supporting a child exploring geometric wooden pegboard patterns" loading="lazy" />
+          <article class="prog-bento-card prog-bento-card--wide prog-bento-card--cobalt" data-filter-item="services-programmes" data-category="early-development">
+            <div class="prog-bento-card__media">
+              <div class="prog-bento-card__frame">
+                <img src="../assets/images/px-8535147.jpg" alt="Educator gently supporting a child exploring geometric wooden pegboard patterns" loading="lazy" />
+              </div>
+              <div class="prog-bento-card__float" aria-hidden="true">
+                <span class="floating-live-dot"></span>
+                <span>Whole-Child Enrichment</span>
+              </div>
             </div>
-            <div class="programme-row__body">
-              <div><span class="pill pill--blue">Early Development</span></div>
-              <h3>Early Development Activities</h3>
-              <p>Enriching daily activities supporting holistic cognitive, physical, emotional, and social growth through sensory play, rhythm, movement, and tactile coordination.</p>
-              <p style="font-size: var(--text-xs); font-weight: 600; color: var(--text-muted);">Participation: Configured across LittleRoots learning stages</p>
-              <div class="btn-group" style="margin-top: 0.4rem;">
-                <a class="btn btn--primary btn--sm" href="service-details.html?programme=early-development">Programme Details</a>
-                <a class="btn btn--secondary btn--sm" href="contact.html?programme=Early%20Development%20Activities#admissions">Enquire</a>
+            <div class="prog-bento-card__body">
+              <div>
+                <div class="prog-bento-card__head">
+                  <span class="pill pill--blue">Early Development</span>
+                  <span class="prog-bento-card__num" aria-hidden="true">04</span>
+                </div>
+                <h3 style="margin-top: 0.75rem;">Early Development Activities</h3>
+                <p style="font-size: var(--text-sm); margin-top: 0.55rem;">Enriching daily activities supporting holistic cognitive, physical, emotional, and social growth through sensory play, rhythm, movement, and tactile coordination.</p>
+                <div class="prog-focus-chips" aria-label="Early Development highlights">
+                  <span class="prog-focus-chip">Music &amp; Rhythm</span>
+                  <span class="prog-focus-chip">Fine Motor Play</span>
+                  <span class="prog-focus-chip">Sensory Wonder</span>
+                </div>
+              </div>
+              <div>
+                <p class="prog-bento-card__meta">Participation: Configured across LittleRoots learning stages</p>
+                <div class="btn-group">
+                  <a class="btn btn--primary btn--sm" href="service-details.html?programme=early-development">Programme Details</a>
+                  <a class="btn btn--secondary btn--sm" href="contact.html?programme=Early%20Development%20Activities#admissions">Enquire</a>
+                </div>
               </div>
             </div>
           </article>
