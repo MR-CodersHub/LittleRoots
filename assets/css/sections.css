@@ -1879,9 +1879,93 @@
   font-size: var(--text-sm);
 }
 
+.config-value a,
+.config-note a,
+.floating-card__sub a {
+  color: var(--text-primary);
+  transition: color var(--transition-fast);
+}
+
+.config-value a:hover,
+.config-note a:hover,
+.floating-card__sub a:hover {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
 .config-note {
   font-size: 0.76rem;
   color: var(--text-muted);
+}
+
+.contact-social-strip {
+  margin-top: 1.45rem;
+  padding: 1.15rem 1.4rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-social-strip__meta {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.contact-social-strip__title {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.contact-social-strip__sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.contact-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.contact-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  padding: 0.54rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface-muted);
+  color: var(--text-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-social-pill svg {
+  width: 15px;
+  height: 15px;
+  color: var(--accent-primary);
+  transition: color var(--transition-fast);
+}
+
+.contact-social-pill:hover {
+  background-color: #F97352;
+  border-color: #F97352;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-xs);
+}
+
+.contact-social-pill:hover svg {
+  color: #FFFFFF;
 }
 
 /* Accessible Form Controls */
@@ -2331,6 +2415,43 @@
     width: 100%;
     min-width: 0;
   }
+}
+
+.maintenance-contact-strip {
+  margin-top: 1.75rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  gap: 0.85rem;
+  justify-items: center;
+}
+
+.maintenance-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem 1.25rem;
+  font-size: var(--text-sm);
+}
+
+.maintenance-contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: var(--text-heading);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.maintenance-contact-links a svg {
+  width: 15px;
+  height: 15px;
+  color: var(--accent-primary);
+}
+
+.maintenance-contact-links a:hover {
+  color: var(--accent-primary);
+  text-decoration: underline;
 }
 
 /* Service Details Timeline */

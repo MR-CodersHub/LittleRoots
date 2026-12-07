@@ -54,6 +54,13 @@ a {
   text-decoration: none;
 }
 
+a[href^="tel:"],
+a[href*="wa.me"],
+a[href*="maps.google"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
 ul,
 ol {
   margin: 0;
