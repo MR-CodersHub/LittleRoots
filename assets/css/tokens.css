@@ -67,16 +67,16 @@
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* Fluid Type Scale */
-  --text-xs: 0.78rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-md: 1.125rem;
-  --text-lg: 1.25rem;
-  --text-xl: clamp(1.35rem, 2vw, 1.65rem);
-  --text-2xl: clamp(1.75rem, 3vw, 2.35rem);
-  --text-3xl: clamp(2.15rem, 4vw, 3.15rem);
-  --text-4xl: clamp(2.5rem, 5vw, 3.85rem);
+  /* Fluid Type Scale (smooth linear scaling across 320px mobile -> 1440px+ desktop) */
+  --text-xs: clamp(0.74rem, 0.72rem + 0.09vw, 0.82rem);
+  --text-sm: clamp(0.84rem, 0.82rem + 0.14vw, 0.94rem);
+  --text-base: clamp(0.94rem, 0.91rem + 0.18vw, 1.04rem);
+  --text-md: clamp(1.02rem, 0.96rem + 0.28vw, 1.18rem);
+  --text-lg: clamp(1.08rem, 1.02rem + 0.34vw, 1.28rem);
+  --text-xl: clamp(1.22rem, 1.1rem + 0.7vw, 1.65rem);
+  --text-2xl: clamp(1.48rem, 1.24rem + 1.45vw, 2.38rem);
+  --text-3xl: clamp(1.78rem, 1.4rem + 2.15vw, 3.15rem);
+  --text-4xl: clamp(2.05rem, 1.5rem + 2.75vw, 3.85rem);
 
   /* Spacing & Layout */
   --container-max: 1260px;

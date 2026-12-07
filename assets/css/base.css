@@ -143,7 +143,7 @@ h4 {
 }
 
 .lead {
-  font-size: clamp(1.04rem, 1.35vw, 1.18rem);
+  font-size: clamp(0.98rem, 0.94rem + 0.3vw, 1.18rem);
   line-height: 1.72;
   color: var(--text-body);
 }
@@ -264,12 +264,12 @@ h4 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  padding: 0.82rem 1.55rem;
+  gap: clamp(0.42rem, 0.38rem + 0.14vw, 0.55rem);
+  padding: clamp(0.66rem, 0.6rem + 0.25vw, 0.84rem) clamp(1.15rem, 1rem + 0.55vw, 1.6rem);
   border-radius: var(--radius-pill);
   border: 1.5px solid transparent;
   font-family: var(--font-sans);
-  font-size: var(--text-sm);
+  font-size: clamp(0.84rem, 0.82rem + 0.12vw, 0.92rem);
   font-weight: 600;
   line-height: 1.2;
   white-space: nowrap;
@@ -360,20 +360,85 @@ h4 {
 }
 
 .btn--sm {
-  padding: 0.58rem 1.12rem;
-  font-size: var(--text-xs);
+  padding: 0.56rem 1.12rem;
+  font-size: 0.79rem;
 }
 
 .btn--lg {
-  padding: 0.96rem 1.9rem;
-  font-size: var(--text-base);
+  padding: 0.94rem 1.88rem;
+  font-size: 0.98rem;
 }
 
 .btn-group {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.85rem;
+  gap: clamp(0.62rem, 0.56rem + 0.22vw, 0.95rem);
+}
+
+/* Explicit CTA & Button Tiers per Viewport */
+@media (min-width: 1400px) {
+  .btn {
+    padding: 0.88rem 1.72rem;
+    font-size: 0.94rem;
+  }
+  .btn--sm {
+    padding: 0.62rem 1.24rem;
+    font-size: 0.82rem;
+  }
+  .btn--lg {
+    padding: 1.04rem 2.12rem;
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .btn {
+    padding: 0.74rem 1.38rem;
+    font-size: 0.875rem;
+  }
+  .btn--sm {
+    padding: 0.52rem 1.04rem;
+    font-size: 0.77rem;
+  }
+  .btn--lg {
+    padding: 0.86rem 1.65rem;
+    font-size: 0.94rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .btn {
+    padding: 0.7rem 1.25rem;
+    font-size: 0.85rem;
+  }
+  .btn--sm {
+    padding: 0.48rem 0.95rem;
+    font-size: 0.75rem;
+  }
+  .btn--lg {
+    padding: 0.8rem 1.45rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 0.66rem 1.12rem;
+    font-size: 0.84rem;
+  }
+  .btn--sm {
+    padding: 0.46rem 0.86rem;
+    font-size: 0.74rem;
+  }
+  .btn--lg {
+    padding: 0.76rem 1.25rem;
+    font-size: 0.88rem;
+    width: 100%;
+  }
+  .btn-group > .btn:not(.btn--sm) {
+    width: 100%;
+  }
 }
 
 .text-link {
