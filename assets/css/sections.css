@@ -1723,6 +1723,7 @@
 }
 
 .article-card {
+  position: relative;
   border-radius: var(--radius-lg);
   overflow: hidden;
   background-color: var(--bg-surface);
@@ -1735,6 +1736,20 @@
 .article-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
+}
+
+/* Make the whole card actionable through its single "Read Article" link. */
+.article-card__footer .text-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.article-card__footer .text-link:focus-visible::after {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: -3px;
 }
 
 .article-card.is-hidden {

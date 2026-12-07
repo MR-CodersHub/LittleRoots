@@ -467,10 +467,17 @@
         if (el) el.textContent = txt;
       };
 
+      const plainBody = `${a.intro} ${a.bodyHtml}`
+        .replace(/<[^>]*>/g, ' ')
+        .replace(/&[a-z]+;/gi, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      const readingMinutes = Math.max(3, Math.round(plainBody.split(' ').length / 180));
+
       setText('[data-art-category]', a.category);
       setText('[data-art-title]', a.title);
       setText('[data-art-crumb]', a.title);
-      setText('[data-art-meta]', a.attribution);
+      setText('[data-art-meta]', `${a.attribution} · ${readingMinutes} min read`);
       setText('[data-art-intro]', a.intro);
 
       const heroImg = root.querySelector('[data-art-hero-img]');
@@ -514,7 +521,7 @@
                   <h4>${r.title}</h4>
                   <p>${r.excerpt}</p>
                   <div class="article-card__footer">
-                    <a class="text-link" href="blog-details.html?article=${rk}">
+                    <a class="text-link" href="blog-${rk}.html">
                       Read Article <span class="icon-dir" aria-hidden="true">→</span>
                     </a>
                   </div>

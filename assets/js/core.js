@@ -235,7 +235,7 @@
         if ((file === 'services.html' || file === 'service-details.html') && link.dataset.navGroup === 'services') {
           link.classList.add('is-active');
         }
-        if ((file === 'blog.html' || file === 'blog-details.html') && link.dataset.navGroup === 'blog') {
+        if ((file === 'blog.html' || file.startsWith('blog-')) && link.dataset.navGroup === 'blog') {
           link.classList.add('is-active');
         }
         if (file === 'contact.html' && link.dataset.navGroup === 'contact') {
