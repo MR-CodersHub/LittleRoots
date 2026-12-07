@@ -240,16 +240,35 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Smooth Anchor Scrolling & Back-to-Top
+     5. Smooth Anchor Scrolling, Header Progress Bar & Back-to-Top
      ------------------------------------------------------------------------ */
   function initScrolling() {
+    const header = document.querySelector('.site-header');
+    let progressBar = null;
+    if (header) {
+      progressBar = document.createElement('div');
+      progressBar.className = 'header-scroll-progress';
+      progressBar.setAttribute('aria-hidden', 'true');
+      header.appendChild(progressBar);
+    }
+
     const backBtn = document.querySelector('[data-back-to-top]');
-    if (backBtn) {
-      const toggleBack = () => {
+    const updateScrollUI = () => {
+      if (backBtn) {
         backBtn.classList.toggle('is-visible', window.scrollY > 380);
-      };
-      toggleBack();
-      window.addEventListener('scroll', toggleBack, { passive: true });
+      }
+      if (progressBar) {
+        const scrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const ratio = Math.min(1, Math.max(0, window.scrollY / scrollable));
+        progressBar.style.setProperty('--scroll-progress', ratio.toFixed(4));
+      }
+    };
+
+    updateScrollUI();
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    window.addEventListener('resize', updateScrollUI, { passive: true });
+
+    if (backBtn) {
       backBtn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
@@ -272,9 +291,34 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Scroll Reveal Observer
+     6. Scroll Reveal Observer & Automatic Grid Stagger Cascade
      ------------------------------------------------------------------------ */
   function initScrollReveal() {
+    const staggerSelectors = [
+      '.programmes-grid',
+      '.bento-gallery',
+      '.stage-grid',
+      '.five-pillars-grid',
+      '.philosophy-list',
+      '.facilities-grid',
+      '.team-grid',
+      '.process-grid',
+      '.articles-grid',
+      '.rhythm-grid',
+      '.contact-cards-grid',
+      '.resources-grid',
+      '.accordion',
+      '.ethos-list',
+      '.triptych-grid'
+    ].join(', ');
+
+    document.querySelectorAll(staggerSelectors).forEach((container) => {
+      container.classList.add('reveal', 'reveal-stagger');
+      Array.from(container.children).forEach((child, idx) => {
+        child.style.setProperty('--stagger-delay', `${(idx % 6) * 70}ms`);
+      });
+    });
+
     const items = document.querySelectorAll('.reveal');
     if (!items.length) return;
 
@@ -296,6 +340,59 @@
     );
 
     items.forEach((el) => observer.observe(el));
+  }
+
+  /* ------------------------------------------------------------------------
+     6b. Ambient Floating Shapes & Subtle Hero Pointer Parallax
+     ------------------------------------------------------------------------ */
+  function initFloatingDecor() {
+    const heroes = document.querySelectorAll('.hero-canvas, .hero-triptych');
+    const orbClasses = ['coral', 'cobalt', 'amber', 'sage'];
+
+    heroes.forEach((hero) => {
+      if (!hero.querySelector('.floating-orbs')) {
+        const layer = document.createElement('div');
+        layer.className = 'floating-orbs';
+        layer.setAttribute('aria-hidden', 'true');
+        orbClasses.forEach((tone) => {
+          const orb = document.createElement('span');
+          orb.className = `floating-orb floating-orb--${tone}`;
+          layer.appendChild(orb);
+        });
+        hero.prepend(layer);
+      }
+    });
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const finePointer = window.matchMedia('(pointer: fine)').matches;
+    if (reduceMotion || !finePointer) return;
+
+    heroes.forEach((hero) => {
+      const orbsLayer = hero.querySelector('.floating-orbs');
+      const floatStack = hero.querySelector('.floating-stack');
+      if (!orbsLayer && !floatStack) return;
+
+      let rafId = 0;
+      hero.addEventListener('mousemove', (e) => {
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          const rect = hero.getBoundingClientRect();
+          const dx = (e.clientX - rect.left) / rect.width - 0.5;
+          const dy = (e.clientY - rect.top) / rect.height - 0.5;
+          if (orbsLayer) {
+            orbsLayer.style.transform = `translate3d(${(dx * 16).toFixed(1)}px, ${(dy * 12).toFixed(1)}px, 0)`;
+          }
+          if (floatStack) {
+            floatStack.style.transform = `translate3d(${(dx * 7).toFixed(1)}px, ${(dy * 5).toFixed(1)}px, 0)`;
+          }
+        });
+      });
+
+      hero.addEventListener('mouseleave', () => {
+        if (orbsLayer) orbsLayer.style.transform = '';
+        if (floatStack) floatStack.style.transform = '';
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -332,6 +429,7 @@
     initActiveNav();
     initScrolling();
     initScrollReveal();
+    initFloatingDecor();
     initNewsletterForm();
   });
 })();
